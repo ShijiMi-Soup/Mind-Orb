@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "OSC Test v001.sln"
+    "dotnet.defaultSolution": "Mind-Orb.slnx"
 }
